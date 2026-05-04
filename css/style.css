@@ -1,0 +1,46 @@
+.NAV{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex; 
+    flex-direction: row; 
+    flex-wrap: nowrap; 
+    justify-content: space-around; 
+    align-items: center; 
+    height: 50px;
+}
+
+header{
+    background-color: yellow;
+}
+
+.mainHOME{
+    width: 100%;
+    max-width: 2000px;
+    display: block;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    background-color: blue;
+}
+
+.Foto{
+    width: 200px;
+    height: auto;
+}
+
+footer{
+    background-color: red;
+}
+
+.Flex-Destacados{
+    background-color: blue;
+    display: flex;
+    flex-direction: column;
+}
+
+.Flex-Destacados img{
+ width: 100%;
+ height: 300px;
+ object-fit: cover;
+ align-items: center;
+}
